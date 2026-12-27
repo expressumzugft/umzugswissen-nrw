@@ -1,9 +1,24 @@
-
 # Umzugswissen NRW – Express Umzug FT
 
 Praxiswissen, Checklisten, Vorlagen und Planungshilfen für Umzüge, Haushaltsauflösungen und Immobilienservices in Nordrhein-Westfalen.
 
 Herausgegeben von Express Umzug FT unter der Leitung von Alexander Fischer, Inhaber.
+
+## Kostenlose Checklisten und PDF-Vorlagen
+
+| Dokument | Anwendungsbereich |
+| --- | --- |
+| [Umzugscheckliste und Adressänderung (PDF)](umzugscheckliste-adressaenderung-nrw.pdf) | Vorbereitung und Organisation eines Privatumzugs |
+| [Umzugsgutliste (PDF)](umzugsgutliste.pdf) | Erfassung von Möbeln, Kartons und Umzugsgut |
+| [Firmenumzug und Büroumzug (PDF)](checkliste-firmenumzug-bueroumzug.pdf) | Planung von Büro-, Praxis- und Gewerbeumzügen |
+| [Haushaltsauflösung und Entrümpelung (PDF)](checkliste-haushaltsaufloesung-entruempelung.pdf) | Räumung, Entsorgung und Objektübergabe |
+| [Umzug über das Jobcenter (PDF)](checkliste-umzug-jobcenter.pdf) | Vorbereitung eines Antrags auf Kostenübernahme |
+| [Umzugszuschuss der Pflegekasse (PDF)](checkliste-umzugszuschuss-pflegekasse.pdf) | Vorbereitung eines Zuschussantrags |
+| [Wohnungsübergabeprotokoll (PDF)](wohnungsuebergabeprotokoll.pdf) | Dokumentation bei Einzug und Auszug |
+| [Kündigung des Mietvertrages (PDF)](vorlage-kuendigung-mietvertrag.pdf) | Vorlage für eine ordentliche Kündigung |
+| [Mietschuldenfreiheitsbescheinigung (PDF)](mietschuldenfreiheitsbescheinigung.pdf) | Freiwillige Bestätigung durch den Vermieter |
+
+Die Dokumente stehen kostenlos zur persönlichen Nutzung bereit. Bitte keine ausgefüllten Formulare oder personenbezogenen Daten auf GitHub veröffentlichen.
 
 ## Themen der Wissensdatenbank
 
@@ -42,6 +57,9 @@ Die Kosten richten sich insbesondere nach:
 
 Ein verbindliches Festpreisangebot wird individuell nach Prüfung des Auftrags erstellt.
 
+Weitere Informationen:
+https://expressumzugft.de/umzugsangebot-nrw/
+
 ## Geschäftskunden und Hausverwaltungen
 
 Koordinierte Lösungen für Firmenumzüge, Wohnungsräumungen, Nachlassauflösungen, fachgerechte Entsorgung, Renovierung, Endreinigung und Objektvorbereitung zur Wiedervermietung.
@@ -64,10 +82,13 @@ Darüber hinaus deutschlandweite und internationale Umzüge.
 - Standort: Schwelm, Nordrhein-Westfalen, Deutschland
 - Website: https://expressumzugft.de/
 - E-Mail: info@expressumzugft.de
+- Telefon: +49 1523 6651804
 
-## Dokumente und Planungshilfen
+## Hinweise
 
-Diese Wissensdatenbank wird schrittweise um Checklisten, PDF-Vorlagen, Berechnungshilfen und praktische Fachinformationen erweitert.
+Die Wissensdatenbank wird schrittweise um praktische Fachinformationen, Berechnungshilfen und weitere Vorlagen erweitert.
+
+Die Informationen dienen der Orientierung und ersetzen keine individuelle Rechtsberatung. Über Zuschüsse und Kostenübernahmen entscheiden die zuständigen Leistungsträger.
 
 ## Kontakt und weitere Informationen
 
